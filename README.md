@@ -14,7 +14,7 @@ Free and open to anyone, with no sign-up.
 
 | You want to learn | Start here | What you do |
 |---|---|---|
-| API security | [API security lab](https://sarathg.me/shopeasy.html?utm_source=github&utm_medium=referral&utm_campaign=readme-labs) | Break an online store's API, then attack the fixed version |
+| API security | [API security lab](https://sarathg.me/midas.html?utm_source=github&utm_medium=referral&utm_campaign=readme-labs) | Break an online store's API, then attack the fixed version |
 | Application security testing | [Pandora SAST and DAST lab](https://sarathg.me/pandora.html?utm_source=github&utm_medium=referral&utm_campaign=readme-labs) | Scan a vulnerable shop with SonarQube, OWASP ZAP and Nessus |
 | SOC work | [Wazuh SOC lab](https://sarathg.me/wazuh.html?utm_source=github&utm_medium=referral&utm_campaign=readme-labs) | Run attacks from Kali and detect them in a dashboard |
 | Log analysis | [Splunk guide](https://sarathg.me/soc_splunk.html?utm_source=github&utm_medium=referral&utm_campaign=readme-labs) · [Wazuh log analysis](https://sarathg.me/wazuh-log-analysis.html?utm_source=github&utm_medium=referral&utm_campaign=readme-labs) | Write the searches an analyst uses |
