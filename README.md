@@ -14,12 +14,14 @@ Free and open to anyone, with no sign-up.
 
 | You want to learn | Start here | What you do |
 |---|---|---|
+| How APIs work | [API Lab](https://sarathg.me/apilab.html?utm_source=github&utm_medium=referral&utm_campaign=readme-labs) | Send requests to a practice shop API, in the browser |
 | API security | [API security lab](https://sarathg.me/midas.html?utm_source=github&utm_medium=referral&utm_campaign=readme-labs) | Break an online store's API, then attack the fixed version |
 | Application security testing | [Pandora SAST and DAST lab](https://sarathg.me/pandora.html?utm_source=github&utm_medium=referral&utm_campaign=readme-labs) | Scan a vulnerable shop with SonarQube, OWASP ZAP and Nessus |
 | SOC work | [Wazuh SOC lab](https://sarathg.me/wazuh.html?utm_source=github&utm_medium=referral&utm_campaign=readme-labs) | Run attacks from Kali and detect them in a dashboard |
 | Log analysis | [Splunk guide](https://sarathg.me/soc_splunk.html?utm_source=github&utm_medium=referral&utm_campaign=readme-labs) · [Wazuh log analysis](https://sarathg.me/wazuh-log-analysis.html?utm_source=github&utm_medium=referral&utm_campaign=readme-labs) | Write the searches an analyst uses |
 | Digital forensics | [Solve a data leak](https://sarathg.me/forensics-lab/?utm_source=github&utm_medium=referral&utm_campaign=readme-labs) | Work a full evidence pack: USB image, network capture, emails and memory |
 | OSINT | [OSINT guide](https://sarathg.me/osint.html?utm_source=github&utm_medium=referral&utm_campaign=readme-labs) | Investigate with public sources |
+| Privacy and metadata | [Metadata cleaner](https://sarathg.me/metadata.html?utm_source=github&utm_medium=referral&utm_campaign=readme-labs) | See what your files reveal, then remove it |
 | Network pivoting | [Pivoting and tunnelling](https://sarathg.me/pivoting-tunneling-port-forwarding.html?utm_source=github&utm_medium=referral&utm_campaign=readme-labs) | Reach hidden networks with SSH, chisel and socat |
 | Attack and defence together | [Parallax](https://parallax.sarathg.me/?utm_source=github&utm_medium=referral&utm_campaign=readme-labs) | Play the same breach from both sides, in the browser |
 
